@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "everlit-lighting-co",
+  "compatibility_date": "2026-05-27",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "Everlit Lighting Co. Website"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
